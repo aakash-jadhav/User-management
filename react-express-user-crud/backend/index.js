@@ -52,11 +52,7 @@ app.use(express.json());
 // Tables are like drawers, rows are like files, columns are like file properties
 // createConnection() sets up the connection info (doesn't connect yet)
 const db = mysql.createConnection({
-  host: 'mysql-8b6d20d-user-d665.d.aivencloud.com',  // Where the database server is
-  user: 'avnadmin',                                    // Username to log in
-  password: 'AVNS_ImdiNdGvbN00xz1ppzm',               // Password to log in
-  database: 'defaultdb',                               // Which database to use
-  port: 26144                                          // Port number for database connection
+                                        // Port number for database connection
 });
 
 // ============================================
