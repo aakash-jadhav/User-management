@@ -1,0 +1,195 @@
+/* ============================================
+   CSS RESET & BASE STYLES
+   ============================================ */
+
+/* * = universal selector (applies to ALL elements) */
+/* This resets default browser styles so we start with a clean slate */
+* {
+    margin: 0;              /* Remove default spacing around elements */
+    padding: 0;             /* Remove default padding inside elements */
+    box-sizing: border-box;  /* Include padding/border in element's total width */
+}
+
+/* Body styles apply to the entire page */
+body {
+    font-family: Arial, sans-serif;  /* Set default font */
+    background-color: #f5f5f5;        /* Light gray background */
+    padding: 20px;                     /* Space around the edges */
+}
+
+/* Main container holds all our content */
+.container {
+    max-width: 1200px;                 /* Don't let it get wider than 1200px */
+    margin: 0 auto;                    /* Center the container horizontally */
+    background-color: white;           /* White background for content */
+    padding: 30px;                      /* Space inside the container */
+    border-radius: 8px;                 /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+/* ============================================
+   TYPOGRAPHY (Text Styles)
+   ============================================ */
+
+/* Main heading at top of page */
+h1 {
+    color: #333;            /* Dark gray text */
+    margin-bottom: 30px;    /* Space below heading */
+    text-align: center;      /* Center the text */
+}
+
+/* Section headings (like "Add New User", "All Users") */
+h2 {
+    color: #555;            /* Medium gray text */
+    margin-bottom: 20px;    /* Space below heading */
+}
+
+/* ============================================
+   FORM STYLES
+   ============================================ */
+
+/* Container that holds the form */
+.form-container {
+    background-color: #f9f9f9;  /* Very light gray background */
+    padding: 20px;                /* Space inside the form container */
+    border-radius: 5px;          /* Slightly rounded corners */
+    margin-bottom: 30px;          /* Space below form */
+}
+
+/* Each form field group (label + input) */
+.form-group {
+    margin-bottom: 15px;  /* Space between each form field */
+}
+
+/* Labels for form inputs */
+label {
+    display: block;        /* Makes label take full width (on its own line) */
+    margin-bottom: 5px;   /* Small space between label and input */
+    color: #333;          /* Dark gray text */
+    font-weight: bold;    /* Make text bold */
+}
+
+/* All text input fields */
+/* [type="text"] is an attribute selector - targets inputs with type="text" */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="tel"] {
+    width: 100%;              /* Take up full width of container */
+    padding: 10px;            /* Space inside the input box */
+    border: 1px solid #ddd;   /* Light gray border */
+    border-radius: 4px;        /* Slightly rounded corners */
+    font-size: 16px;          /* Text size */
+}
+
+/* When user clicks into an input field (it gets "focus") */
+input:focus {
+    outline: none;            /* Remove default browser outline */
+    border-color: #4CAF50;    /* Change border to green when focused */
+}
+
+/* ============================================
+   BUTTON STYLES
+   ============================================ */
+
+/* Base styles for all buttons */
+button {
+    padding: 10px 20px;      /* Space inside button (top/bottom, left/right) */
+    border: none;            /* Remove default border */
+    border-radius: 4px;      /* Rounded corners */
+    cursor: pointer;         /* Show hand cursor when hovering */
+    font-size: 16px;         /* Text size */
+    margin-right: 10px;      /* Space to the right of button */
+}
+
+/* Submit button (Add User / Update User) */
+/* #submit-btn targets element with id="submit-btn" */
+#submit-btn {
+    background-color: #4CAF50;  /* Green background */
+    color: white;                /* White text */
+}
+
+/* When mouse hovers over submit button */
+#submit-btn:hover {
+    background-color: #45a049;  /* Darker green */
+}
+
+/* Cancel button */
+#cancel-btn {
+    background-color: #f44336;  /* Red background */
+    color: white;                /* White text */
+}
+
+/* When mouse hovers over cancel button */
+#cancel-btn:hover {
+    background-color: #da190b;  /* Darker red */
+}
+
+/* ============================================
+   TABLE STYLES
+   ============================================ */
+
+/* Container for the table */
+.table-container {
+    overflow-x: auto;  /* Add horizontal scrollbar if table is too wide */
+}
+
+/* The table itself */
+table {
+    width: 100%;              /* Take up full width */
+    border-collapse: collapse; /* Remove gaps between table cells */
+    margin-top: 20px;         /* Space above table */
+}
+
+/* Table header (column titles row) */
+thead {
+    background-color: #4CAF50;  /* Green background */
+    color: white;               /* White text */
+}
+
+/* Table header cells (th) and data cells (td) */
+th, td {
+    padding: 12px;           /* Space inside each cell */
+    text-align: left;        /* Align text to the left */
+    border-bottom: 1px solid #ddd;  /* Light gray line under each row */
+}
+
+/* When mouse hovers over a table row */
+tbody tr:hover {
+    background-color: #f5f5f5;  /* Light gray background */
+}
+
+/* ============================================
+   TABLE ACTION BUTTONS
+   ============================================ */
+
+/* Edit button in the Actions column */
+.edit-btn {
+    background-color: #2196F3;  /* Blue background */
+    color: white;                /* White text */
+    padding: 5px 10px;           /* Smaller padding than main buttons */
+    border: none;                /* No border */
+    border-radius: 3px;          /* Rounded corners */
+    cursor: pointer;             /* Hand cursor on hover */
+    margin-right: 5px;           /* Space to the right */
+}
+
+/* Edit button hover effect */
+.edit-btn:hover {
+    background-color: #0b7dda;  /* Darker blue */
+}
+
+/* Delete button in the Actions column */
+.delete-btn {
+    background-color: #f44336;  /* Red background */
+    color: white;                /* White text */
+    padding: 5px 10px;           /* Smaller padding than main buttons */
+    border: none;                /* No border */
+    border-radius: 3px;          /* Rounded corners */
+    cursor: pointer;             /* Hand cursor on hover */
+}
+
+/* Delete button hover effect */
+.delete-btn:hover {
+    background-color: #da190b;  /* Darker red */
+}

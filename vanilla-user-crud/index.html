@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- This tells the browser we're using HTML5 -->
+<html lang="en">
+<head>
+    <!-- Character encoding - tells browser how to interpret text -->
+    <meta charset="UTF-8">
+    <!-- Makes the page responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User CRUD - Vanilla JavaScript</title>
+    <!-- Links to our CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container that holds everything -->
+    <div class="container">
+        <h1>User Management</h1>
+        
+        <!-- Form section: Used to add new users or edit existing ones -->
+        <!-- This form will be controlled by JavaScript in script.js -->
+        <div class="form-container">
+            <h2 id="form-title">Add New User</h2>
+            <!-- id="user-form" lets JavaScript find and control this form -->
+            <form id="user-form">
+                <!-- Hidden input stores the user ID when editing (not visible to user) -->
+                <!-- We need this to know which user we're updating -->
+                <input type="hidden" id="user-id" value="">
+                
+                <!-- Each form-group contains a label and input field -->
+                <!-- The "for" attribute connects label to input (helps with accessibility) -->
+                <!-- "required" means user must fill this field before submitting -->
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <!-- id="name" lets JavaScript read/write the value -->
+                    <input type="text" id="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <!-- type="email" validates that it's a proper email format -->
+                    <input type="email" id="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">Age:</label>
+                    <!-- type="number" only allows numbers, min="1" prevents negative ages -->
+                    <input type="number" id="age" required min="1">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone:</label>
+                    <!-- type="tel" is for telephone numbers (shows number pad on mobile) -->
+                    <input type="tel" id="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="city">City:</label>
+                    <input type="text" id="city" required>
+                </div>
+                
+                <!-- type="submit" triggers form submission when clicked -->
+                <!-- JavaScript will change button text to "Update User" when editing -->
+                <button type="submit" id="submit-btn">Add User</button>
+                <!-- Cancel button only shows when editing (hidden by default) -->
+                <!-- type="button" prevents it from submitting the form -->
+                <button type="button" id="cancel-btn" style="display: none;">Cancel</button>
+            </form>
+        </div>
+        
+        <!-- Table section: Displays all users in a table format -->
+        <div class="table-container">
+            <h2>All Users</h2>
+            <table id="users-table">
+                <!-- thead = table header (column titles) -->
+                <thead>
+                    <tr>
+                        <!-- th = table header cell (bold, centered by default) -->
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Age</th>
+                        <th>Phone</th>
+                        <th>City</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <!-- tbody = table body (where user data rows will appear) -->
+                <!-- id="users-tbody" lets JavaScript add rows here dynamically -->
+                <tbody id="users-tbody">
+                    <!-- JavaScript will create table rows here when page loads -->
+                    <!-- Each row will show one user's data with Edit/Delete buttons -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+    <!-- This loads our JavaScript file at the end so HTML is ready first -->
+    <!-- Script runs after the page HTML is loaded -->
+    <script src="script.js"></script>
+</body>
+</html>
